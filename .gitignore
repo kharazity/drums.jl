@@ -1,0 +1,15 @@
+# Julia artifacts
+Manifest.toml
+*.wav
+*.log
+
+# Debug scripts
+debug_*.jl
+test_*.jl
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store

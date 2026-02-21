@@ -1,0 +1,37 @@
+name = "Drums"
+uuid = "a1234567-b234-c345-d456-e5678f901234"
+version = "0.1.0"
+authors = ["kharazi"]
+
+[deps]
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"
+Ferrite = "c061ca5d-56c9-439f-9c0e-210fe06d3992"
+FerriteGmsh = "4f95f4f8-b27c-4ae5-9a39-ea55e634e36b"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+Gmsh = "705231aa-382f-11e9-3f0c-b7cb4346fdeb"
+IJulia = "7073ff75-c697-5162-941a-fcdaad2a7d2a"
+KrylovKit = "0b1a1467-8014-51b9-945f-bf0ae24f4b77"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+WAV = "8149f6b0-98f6-5db9-b78f-408fbbb8ef88"
+
+[compat]
+BenchmarkTools = "1.6.3"
+FFTW = "1.10.0"
+Ferrite = "1.3.0"
+FerriteGmsh = "1.2.1"
+GLMakie = "0.13.8"
+Gmsh = "0.3.1"
+IJulia = "1.34.3"
+KrylovKit = "0.10.2"
+LinearAlgebra = "1.12.0"
+SparseArrays = "1.12.0"
+WAV = "1.2.0"
+julia = "1.10"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
